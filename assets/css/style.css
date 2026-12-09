@@ -1,0 +1,469 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #134E4A;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+.form-link a {
+    color: #0D9488;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.form-link a:hover {
+    text-decoration: underline;
+}
+
+/* Registration Form */
+
+.form-container {
+    width: 100%;
+    max-width: 420px;
+}
+.form-container h2,
+.form-container h1 {
+    position: static;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.form-box {
+    width: 100%;
+    max-width: 420px;
+    background: #F0FDFA;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+h2 {
+    position: absolute;
+    top: 30px;
+    color: #0D9488;
+    font-size: 28px;
+    font-weight: 600;
+}
+h1 {
+    position: absolute;
+    top: 80px;
+    color: #0D9488;
+    font-size: 16px;
+}
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333333;
+    margin-bottom: 7px;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #c4c4c4;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    font-family: inherit;
+    background: #fafafa;
+    transition: 0.3s;
+}
+input:focus,
+select:focus {
+    border-color: #0D9488;
+    background: #ffffff;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+input[type="submit"] {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #0D9488;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+input[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(16, 19, 32, 0.4);
+}
+.form-box .form-link {
+    text-align: center;
+    margin-top: 20px;
+    color: #666;
+    font-size: 14px;
+}
+
+
+@media (max-width: 480px) {
+    form {
+        padding: 25px 20px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+}
+
+/* Login Page */
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #134E4A;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    background:#F0FDFA ;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.login-card h2 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.login-card .title {
+    text-align: center;
+    color:#0D9488 ;
+    margin-bottom: 25px;
+}
+.login-card .welcome-title {
+    text-align: center;
+    color: #134E4A;
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.login-card input[type="email"],
+.login-card input[type="password"] {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 18px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.login-card input:focus {
+    border-color: #0D9488;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+.login-card input[type="submit"] {
+    width: 100%;
+    padding: 13px;
+    background: #0D9488;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-card input[type="submit"]:hover {
+    background: #0D9488;
+}
+
+.login-links {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.login-links p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.login-links a {
+    color: #0D9488;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-links a:hover {
+    text-decoration: underline;
+}
+
+.login-links .forgot-link {
+    display: block;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+
+
+/* All Users  */
+
+.users-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto;
+    background: #F0FDFA;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+}
+.users-container h1 {
+    position: static;
+    color: #0D9488;
+    text-align: center;
+    margin-bottom: 25px;
+}
+.users-container h2 {
+    position: static;
+    color: #0D9488;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form-link {
+    color: #1c635e;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.form-link:hover {
+    color: #0D9488;
+    text-decoration: underline;
+}
+
+
+.edit-btn {
+    background: #0D9488;
+    color: white;
+    padding: 7px 14px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.edit-btn:hover {
+    background: #0F766E;
+}
+
+
+.delete-btn {
+    background: #96706b;
+    color: white;
+    padding: 7px 14px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.delete-btn:hover {
+    background: #7F1D1D;
+}
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.users-table th {
+    background: #0D9488;
+    color: white;
+    padding: 14px;
+}
+
+.users-table td {
+    padding: 13px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+
+@media (max-width: 600px) {
+    .users-container {
+        width: 95%;
+        padding: 15px;
+        overflow-x: auto;
+    }
+
+    .users-table {
+        min-width: 550px;
+    }
+}
+/* Edit Page */
+
+.edit-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #134E4A;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.edit-card {
+    width: 100%;
+    max-width: 400px;
+    background:#F0FDFA ;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.edit-card h2 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.edit-card .title {
+    text-align: center;
+    color:#0D9488 ;
+    margin-bottom: 25px;
+}
+
+.edit-card input[type="username"],
+.edit-card input[type="email"] {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 18px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.edit-card input:focus {
+    border-color: #0D9488;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+.edit-card input[type="submit"] {
+    width: 100%;
+    padding: 13px;
+    background: #0D9488;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.edit-card input[type="submit"]:hover {
+    background: #0D9488;
+}
+
+/* Forgot Password Page */
+
+.forgot-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #134E4A;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+.forgot-card {
+    width: 100%;
+    max-width: 400px;
+    background: #F0FDFA;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    box-sizing: border-box;
+}
+
+.forgot-card .title {
+    text-align: center;
+    color: #0D9488;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.forgot-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.forgot-card label {
+    margin-bottom: 7px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.forgot-card input[type="email"],
+.forgot-card input[type="password"] {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 18px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.forgot-card input:focus {
+    border-color: #0D9488;
+    box-shadow: 0 0 5px rgba(13, 148, 136, 0.3);
+}
+
+.forgot-card input[type="submit"] {
+    width: 100%;
+    padding: 13px;
+    background: #0D9488;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.forgot-card input[type="submit"]:hover {
+    background: #0F766E;
+}
+
+.forgot-card .form-link {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: #0D9488;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
