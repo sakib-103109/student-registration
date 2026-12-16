@@ -86,6 +86,43 @@ if ($action == 'reg') {
         header("location:all-users.php");
         exit;
     };
+}$message = '';
+
+if (isset($_POST['submit'])) {
+
+    $email = $_POST['email'];
+
+    $query = "select * form students where email = '$email'";
+    $result = mysqli_query($conn, $query);
+
+    if (mysqli_num_rows($result) > 0) {
+
+        $password = $_POST['password'];
+        $confirm = $_POST['confirm'];
+
+        if ($password == $confirm) {
+
+            $hashed = password_hash($password, PASSWORD_BCRYPT);
+
+            $update = "update students set password='$hashed' where email='$email'";
+
+            mysqli_query($conn, $update);
+
+            $message = "Password changed successfully!";
+
+        } else {
+
+            $message = "Password does not match!";
+
+        }
+
+    } else {
+
+        $message = "Email not found!";
+
+    }
 }
+
+?>
 
 

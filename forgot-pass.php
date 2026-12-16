@@ -3,35 +3,33 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Forgot Password</title>
-    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
-<body class="forgot-page">
+<body>
 
-    <div class="forgot-card">
+    <h2>Reset Password</h2>
 
-        <p class="title">Reset Password</p>
+    <form method="POST">
 
-        <form method="POST">
+        <input type="email" name="email" placeholder="Enter Email" required>
+        <br><br>
 
-            <label>Email:</label>
-            <input type="email" name="email">
+        <input type="password" name="password" placeholder="New Password" required>
+        <br><br>
 
-            <label>New Password:</label>
-            <input type="password" name="password">
+        <input type="password" name="confirm" placeholder="Confirm Password" required>
+        <br><br>
 
-            <label>Confirm Password:</label>
-            <input type="password" name="confirm_password">
+        <button type="submit" name="submit">
+            Reset Password
+        </button>
 
-            <input type="submit" value="Reset Password">
+    </form>
 
-        </form>
+    <p><?php echo $message; ?></p>
 
-        <a href="login.php" class="form-link">Back to Login</a>
-
-    </div>
+    <a href="login.php">Back to Login</a>
 
 </body>
 </html>
